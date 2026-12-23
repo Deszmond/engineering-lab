@@ -6,9 +6,10 @@ The aim is to develop transferable engineering skills through problem modelling,
 
 ## Challenges
 
-| Challenge | Language | Skills | Status |
-| --- | --- | --- | --- |
-| [001 — Duplicate-proof event check-in](challenge-001-event-check-in/) | Python | Hashing, testing, relational modelling | Complete |
+| Challenge                                                                                           | Language    | Skills                                                          | Status   |
+| --------------------------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------------- | -------- |
+| [001 — Duplicate-proof event check-in](challenge-001-event-check-in/)                               | Python      | Hashing, testing, relational modelling                          | Complete |
+| [002 — Genre Discovery Database [SQL & Python]](challenge-002-genre-discovery-database-sql-python/) | SQL, Python | Normalisation, joins, parameterised queries, database integrity | Complete |
 
 ## Workflow
 
