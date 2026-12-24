@@ -29,8 +29,26 @@ For n input products and k matching products, filtering takes O(n) time and prod
 
 I reproduced the bugs, reasoned about the comparator, iteratively corrected the function, wrote the remaining assertions after guidance on JavaScript testing, and explained the engineering trade-offs. The first assertion, syntax explanations, retrieval notes, code comments and packaging were AI-assisted. My final corrected function is preserved.
 
-## Run
 
-Open [challenge.js](challenge.js) in VS Code and run it with Node.js, or copy it into a browser DevTools Console you have opened on a page intended for your own testing. The notebook is a Colab-compatible documentation notebook; the JavaScript itself runs in the browser or Node.js, not the standard Colab Python kernel.
+## Run locally
+
+Requirements: Node.js 18 or newer for the built-in test runner. No npm packages are required. Open a terminal in this challenge folder.
+
+```bash
+node challenge.js
+node --test challenge.test.js
+```
+
+The first command displays the corrected product catalogue. The second runs the six original acceptance conditions as separately named tests, with throwing assertions. The source file can also be pasted into a browser DevTools Console to run the example; the notebook retains the original browser assertions.
+
+| File | Purpose |
+| --- | --- |
+| [challenge.js](challenge.js) | Original submitted function and runnable catalogue demonstration |
+| [challenge.test.js](challenge.test.js) | Six separate Node.js acceptance tests |
+| [challenge.ipynb](challenge.ipynb) | Original bugs, debugging process, DevTools assertions and reflection |
+
+**Standalone packaging:** AI separated the tests, added a CommonJS export and direct-run guard, and converted the same acceptance conditions to throwing Node.js assertions. The learner's filter predicate, comparator, function logic, test inputs and expected conditions are unchanged. The sixth test still verifies original length and price order, not deep object equality. All six standalone tests were verified by the assistant.
+
+The notebook is a Colab-compatible documentation notebook; the JavaScript runs in Node.js or a browser, not the standard Colab Python kernel.
 
 [Open the challenge notebook](challenge.ipynb).
