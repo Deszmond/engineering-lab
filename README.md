@@ -1,15 +1,16 @@
 # Engineering Lab
 
-A collection of practical software engineering challenges completed alongside my MSc in Computer Science.
+A self initiated collection of practical software engineering challenges completed alongside my MSc in Computer Science, designed to support my personal and professional development beyond the academic curriculum.
 
-The aim is to develop transferable engineering skills through problem modelling, implementation, testing, debugging, data modelling and technical reflection. Challenges become more demanding as earlier skills are demonstrated.
+The aim is to develop transferable engineering skills through problem modelling, implementation, testing, debugging, data modelling and technical reflection. Challenges progressively increase in complexity as I demonstrate competence and apply my learning to new engineering problems.
 
 ## Challenges
 
-| Challenge                                                                                           | Language    | Skills                                                          | Status   |
-| --------------------------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------------- | -------- |
-| [001 — Duplicate-proof event check-in](challenge-001-event-check-in/)                               | Python      | Hashing, testing, relational modelling                          | Complete |
-| [002 — Genre Discovery Database [SQL & Python]](challenge-002-genre-discovery-database-sql-python/) | SQL, Python | Normalisation, joins, parameterised queries, database integrity | Complete |
+| Challenge                                                                                                                   | Language    | Skills                                                          | Status   |
+| --------------------------------------------------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------------- | -------- |
+| [001 — Duplicate-proof event check-in](challenge-001-event-check-in/)                                                       | Python      | Hashing, testing, relational modelling                          | Complete |
+| [002 — Genre Discovery Database [SQL & Python]](challenge-002-genre-discovery-database-sql-python/)                         | SQL, Python | Normalisation, joins, parameterised queries, database integrity | Complete |
+| [003 — Product Catalogue Debugging [JavaScript & DevTools]](challenge-003-product-catalogue-debugging-javascript-devtools/) | JavaScript  | Debugging, filtering, sorting, callbacks, testing               | Complete |
 
 ## Workflow
 
